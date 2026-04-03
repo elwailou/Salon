@@ -1,0 +1,45 @@
+name: salon_coiffure
+description: Gestion Salon de Coiffure Femmes
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Base de données locale
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # UI
+  fl_chart: ^0.68.0
+  intl: ^0.19.0
+  flutter_slidable: ^3.1.0
+  google_fonts: ^6.2.1
+  iconsax: ^0.0.8
+
+  # Utilitaires
+  shared_preferences: ^2.2.2
+  crypto: ^3.0.3
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
